@@ -8,22 +8,32 @@
 import UIKit
 
 class calculatorViewController: UIViewController {
+    
+    @IBOutlet weak var sumLabel: UILabel!
+    
+    let value1 = 30
+    let value2 = 70
+    
+    
 
-    override func viewDidLoad() {
+    override func viewDidLoad()
+    {
         super.viewDidLoad()
+        
+        sumLabel.text = " "
 
         // Do any additional setup after loading the view.
     }
     
 
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+    @IBAction func calcButton(_ sender: Any)
+    {
+        let sum = value1 + value2
+        
+        sumLabel.text = "\(sum)"
+        
+        view.backgroundColor = .magenta
     }
-    */
+    
 
 }
