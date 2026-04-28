@@ -124,11 +124,11 @@
             </objects>
             <point key="canvasLocation" x="656" y="272"/>
         </scene>
-        <!--Item 1-->
+        <!--About-->
         <scene sceneID="yqK-n6-EnR">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="CUK-8M-YFK" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="Item 1" selectedImage="line.3.horizontal.button.angledtop.vertical.right.fill" catalog="system" id="ERc-bF-7p4"/>
+                    <tabBarItem key="tabBarItem" title="About" selectedImage="line.3.horizontal.button.angledtop.vertical.right.fill" catalog="system" id="ERc-bF-7p4"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="gto-8F-C4L">
                         <rect key="frame" x="0.0" y="118" width="393" height="54"/>
@@ -143,11 +143,11 @@
             </objects>
             <point key="canvasLocation" x="1559.5419847328244" y="-31.690140845070424"/>
         </scene>
-        <!--Item 2-->
+        <!--Calculator-->
         <scene sceneID="cBu-OP-WAd">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="PRT-jV-fvf" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="Item 2" selectedImage="equal.circle.fill" catalog="system" id="7q3-21-fUO"/>
+                    <tabBarItem key="tabBarItem" title="Calculator" selectedImage="equal.circle.fill" catalog="system" id="7q3-21-fUO"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="0e3-CV-06Z">
                         <rect key="frame" x="0.0" y="118" width="393" height="54"/>

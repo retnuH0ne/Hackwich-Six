@@ -19,6 +19,8 @@ class ViewController: UIViewController {
         
         topLabel.text = "University of Hawaii West Oahu"
         
+        bottomLabel.text = "UH West O'ahu has been the fastest growing school of its type in the nation for the past two years, according to the Chronicle of Higher Education's annual alamanac. Enrollment surged 239 percent between 2006 and 2016, or the most by any public baccalaureate granting institution. In 2017, UH West O'ahu led the list of fastest growing colleges."
+        
     }
 
     @IBAction func buttonPressed(_ sender: Any)
